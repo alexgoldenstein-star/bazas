@@ -1,0 +1,21 @@
+# Config para desplegar el backend en Fly.io.
+# Correr `fly launch` / `fly deploy` desde la RAIZ del proyecto (la-podrida-mvp/)
+# para que el Dockerfile (en server/Dockerfile) pueda copiar tambien shared/.
+
+app = "la-podrida-server"  # cambialo si el nombre ya esta tomado
+primary_region = "eze"      # Ezeiza, Buenos Aires
+
+[build]
+  dockerfile = "server/Dockerfile"
+
+[http_service]
+  internal_port = 2567
+  force_https = true
+  auto_stop_machines = false
+  auto_start_machines = true
+  min_machines_running = 1
+
+[[vm]]
+  cpu_kind = "shared"
+  cpus = 1
+  memory_mb = 256

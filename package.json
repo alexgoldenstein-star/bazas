@@ -1,0 +1,14 @@
+{
+  "name": "la-podrida-mvp",
+  "private": true,
+  "version": "0.1.0",
+  "description": "Simulacion/orquestacion de pruebas. El server y el client tienen sus propios package.json.",
+  "scripts": {
+    "sim": "tsx test/simulate.ts"
+  },
+  "devDependencies": {
+    "tsx": "^4.15.7",
+    "typescript": "^5.4.5",
+    "colyseus.js": "^0.16.0"
+  }
+}

@@ -1,0 +1,97 @@
+* { box-sizing: border-box; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  background: #0f5132;
+  color: #fff;
+  min-height: 100vh;
+}
+.screen {
+  max-width: 480px;
+  margin: 0 auto;
+  padding: 24px 16px 100px;
+  min-height: 100vh;
+}
+.home {
+  display: flex;
+  flex-direction: column;
+  align-items: stretch;
+  gap: 12px;
+  padding-top: 80px;
+  text-align: center;
+}
+.home h1 { margin: 0; font-size: 2.2rem; }
+.subtitle { opacity: 0.8; margin-bottom: 16px; }
+input {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  font-size: 1rem;
+}
+button {
+  padding: 12px;
+  border-radius: 8px;
+  border: none;
+  background: #1c7c4c;
+  color: #fff;
+  font-size: 1rem;
+  cursor: pointer;
+}
+button:disabled { opacity: 0.4; cursor: not-allowed; }
+button.primary { background: #e8a33d; color: #241a00; font-weight: bold; }
+.divider { opacity: 0.6; margin: 4px 0; }
+.error { color: #ffb3b3; background: rgba(0,0,0,0.3); padding: 8px; border-radius: 6px; }
+.error.toast { position: fixed; top: 8px; left: 50%; transform: translateX(-50%); z-index: 10; }
+
+header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 12px; }
+.phase-pill { background: rgba(255,255,255,0.15); padding: 4px 10px; border-radius: 999px; font-size: 0.8rem; }
+
+.players { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 16px; }
+.player-chip {
+  background: rgba(255,255,255,0.08);
+  border-radius: 8px;
+  padding: 8px 10px;
+  font-size: 0.8rem;
+  flex: 1 1 45%;
+}
+.player-chip.turn { outline: 2px solid #e8a33d; }
+.player-chip.disconnected { opacity: 0.4; }
+.player-name { font-weight: bold; }
+.player-meta { opacity: 0.85; }
+
+.panel { background: rgba(255,255,255,0.06); border-radius: 12px; padding: 16px; margin-bottom: 16px; }
+
+.trick-cards { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 8px; }
+.trick-play { display: flex; flex-direction: column; align-items: center; gap: 4px; font-size: 0.75rem; }
+
+.hand {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  display: flex;
+  gap: 6px;
+  padding: 12px;
+  overflow-x: auto;
+  background: rgba(0,0,0,0.25);
+}
+
+.card {
+  min-width: 52px;
+  height: 74px;
+  background: #fff;
+  color: #111;
+  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  font-weight: bold;
+  gap: 4px;
+  flex-shrink: 0;
+}
+.card-rank { font-size: 1rem; }
+.card-suit { font-size: 1.2rem; }
+
+table { width: 100%; border-collapse: collapse; margin-top: 8px; font-size: 0.85rem; }
+th, td { text-align: left; padding: 6px 4px; border-bottom: 1px solid rgba(255,255,255,0.15); }
